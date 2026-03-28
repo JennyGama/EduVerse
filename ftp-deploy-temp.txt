@@ -1,0 +1,9 @@
+open 8.135.66.50
+root
+Ab123465
+binary
+cd /var/www/eduverse/
+lcd "C:\Users\arui\Desktop\Trea\client\dist"
+prompt
+mput *
+bye
